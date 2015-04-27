@@ -77,7 +77,7 @@ These versions differ not only in branding, but also in functionality.
 VLC-Record is available for Windows, Linux (Ubuntu packages available) and Mac OSX 10.6+.
 
 If your Linux version isn't supported, have a look at following page:
- * [BuildVLCRecord How to build VLC-Record on Linux]
+ * [How to build VLC-Record on Linux][9]
 
 ## Download
 
@@ -107,3 +107,4 @@ VLC-Record (and such any available branding) is freeware. Nevertheless it is muc
 [6]: http://forum.kartina.tv/topic/16908-kartinatv-player-270 "Kartina.TV support forum"
 [7]: http://www.pristavka.de/vlc-record "Pristavka.de"
 [8]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=11286909 "Paypal Donation"
+[9]: https://github.com/Jo2003/vlc_record/wiki/Build-on-Linux "Build on Linux"
