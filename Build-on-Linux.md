@@ -3,7 +3,7 @@
 Since Linux is such a wide field it's impossible to provide you with all possible packages so that you find the version that you need. So what we can do? Of course - make it on your own ;-)
 
 ## What do we need?
-At least we need subversion, a compiler (gcc with g++), the qt4 dev framework, the libvlc-dev package, make and in addition checkinstall. To get these things on Ubuntu we run:
+At least we need git, a compiler (gcc with g++), the qt4 dev framework, the libvlc-dev package, make and in addition checkinstall. To get these things on Ubuntu we run:
 
     sudo apt-get install libqt4-dev libx11-dev vlc-nox libvlc-dev build-essential gawk gtk2-engines-pixbuf git
 
